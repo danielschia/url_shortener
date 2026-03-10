@@ -1,0 +1,99 @@
+# Django
+*.log
+*.pot
+*.pyc
+__pycache__
+db.sqlite3
+media
+staticfiles
+*.egg-info
+dist
+build
+
+# Virtual Environment
+venv
+env
+ENV
+env.bak
+venv.bak
+myenv
+.venv
+.env
+pythonenv*
+
+# IDE
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-*
+.project
+.classpath
+
+# Python
+*.py[cod]
+__pycache__
+*.so
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+.pytest_cache
+.coverage
+htmlcov
+.tox
+.mypy_cache
+.dmypy.json
+dmypy.json
+*.prof
+instance
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+
+# Local settings
+local_settings.py
+*/local_settings.py
+*/settings/local.py
+
+# Static files collected
+/staticfiles
+/static_root
+
+# Uploads
+/media
+/uploads
+
+# Database
+*.sqlite3
+*.db
+*.sql
+*.sqlite
+
+# Secrets
+*.pem
+*.key
+*.crt
+**/secrets.json
+**/secrets.yaml
+
+# Testing
+.cache
+.pytest_cache
+.coverage
+htmlcov
+*.cover
+.hypothesis
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+*.ipynb
+
+# Backups
+*.bak
+backup*
